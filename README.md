@@ -410,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0112-path-sum) |
 | [0386-lexicographical-numbers](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0386-lexicographical-numbers) |
 | [0778-swim-in-rising-water](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0778-swim-in-rising-water) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/1233-remove-sub-folders-from-the-filesystem) |
@@ -565,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0112-path-sum) |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/2322-minimum-score-after-removals-on-a-tree) |
 ## Brainteaser
 |  |
@@ -620,6 +622,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0112-path-sum](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0112-path-sum) |
 | [0778-swim-in-rising-water](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0778-swim-in-rising-water) |
 ## Minimax
 |  |
@@ -657,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0112-path-sum) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
