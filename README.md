@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0198-house-robber) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0091-decode-ways) |
 | [0118-pascals-triangle](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0118-pascals-triangle) |
 | [0132-palindrome-partitioning-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0198-house-robber) |
 | [0410-split-array-largest-sum](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0410-split-array-largest-sum) |
 | [0837-new-21-game](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0837-new-21-game) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0076-minimum-window-substring) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0139-word-break) |
 | [0166-fraction-to-recurring-decimal](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0166-fraction-to-recurring-decimal) |
 | [0229-majority-element-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0229-majority-element-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0594-longest-harmonious-subsequence) |
@@ -355,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0091-decode-ways) |
 | [0132-palindrome-partitioning-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0139-word-break) |
 | [0165-compare-version-numbers](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0165-compare-version-numbers) |
 | [0166-fraction-to-recurring-decimal](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0166-fraction-to-recurring-decimal) |
 | [0709-to-lower-case](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0709-to-lower-case) |
@@ -436,12 +440,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0139-word-break) |
 | [0386-lexicographical-numbers](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0386-lexicographical-numbers) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/1233-remove-sub-folders-from-the-filesystem) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0139-word-break) |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/1900-the-earliest-and-latest-rounds-where-players-compete) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 ## Linked List
@@ -692,4 +698,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
