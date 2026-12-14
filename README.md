@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0198-house-robber) |
+| [0216-combination-sum-iii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0410-split-array-largest-sum) |
@@ -528,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0089-gray-code) |
+| [0216-combination-sum-iii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0216-combination-sum-iii) |
 ## Database
 |  |
 | ------- |
