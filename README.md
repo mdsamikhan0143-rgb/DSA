@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0091-decode-ways) |
 | [0118-pascals-triangle](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0118-pascals-triangle) |
+| [0131-palindrome-partitioning](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0198-house-robber) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0079-word-search) |
 | [0087-scramble-string](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0091-decode-ways) |
+| [0131-palindrome-partitioning](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0139-word-break) |
 | [0165-compare-version-numbers](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0165-compare-version-numbers) |
@@ -529,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0089-gray-code) |
+| [0131-palindrome-partitioning](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0216-combination-sum-iii) |
 ## Database
 |  |
