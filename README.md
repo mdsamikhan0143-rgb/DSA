@@ -536,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0175-combine-two-tables) |
 | [0177-nth-highest-salary](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0177-nth-highest-salary) |
 | [0178-rank-scores](https://github.com/mdsamikhan0143-rgb/DSA/tree/master/0178-rank-scores) |
 ## Sliding Window
